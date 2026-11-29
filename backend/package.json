@@ -14,7 +14,7 @@
   "dependencies": {
     "@fastify/cors": "^11.4.3",
     "@fastify/rate-limit": "^11.3.0",
-    "@fastify/static": "^10.1.12",
+    "@fastify/static": "^11.0.0",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@simplewebauthn/server": "^14.1.0",
     "better-sqlite3": "^13.2.0",
