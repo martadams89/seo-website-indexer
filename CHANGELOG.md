@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.51.30](https://github.com/martadams89/seo-website-indexer/compare/v1.51.29...v1.51.30) (2026-11-29)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @fastify/static to v11 ([#644](https://github.com/martadams89/seo-website-indexer/issues/644)) ([6bfb4ff](https://github.com/martadams89/seo-website-indexer/commit/6bfb4ff4130e09d8c4fcd62387cb3aa1cd2c0f06))
+* **deps:** update dependency lucide-react to ^1.84.0 ([#643](https://github.com/martadams89/seo-website-indexer/issues/643)) ([36f931a](https://github.com/martadams89/seo-website-indexer/commit/36f931ad90e2c1bf0e1887dc8fc3ce7c42a576f6))
+
 ## [1.51.29](https://github.com/martadams89/seo-website-indexer/compare/v1.51.28...v1.51.29) (2026-11-28)
 
 
