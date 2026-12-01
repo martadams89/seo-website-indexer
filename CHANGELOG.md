@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.51.31](https://github.com/martadams89/seo-website-indexer/compare/v1.51.30...v1.51.31) (2026-11-30)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency nodemailer to ^10.6.2 ([#647](https://github.com/martadams89/seo-website-indexer/issues/647)) ([5560c01](https://github.com/martadams89/seo-website-indexer/commit/5560c01168d609742ac852fa9fb796cdc5d5d2dc))
+
+
+### 🧹 Maintenance
+
+* **deps:** update renovatebot/github-action action to v48.0.1 ([#646](https://github.com/martadams89/seo-website-indexer/issues/646)) ([8501c10](https://github.com/martadams89/seo-website-indexer/commit/8501c10bb6ad8a80df709c8b3cb2cd208280d986))
+
 ## [1.51.30](https://github.com/martadams89/seo-website-indexer/compare/v1.51.29...v1.51.30) (2026-11-29)
 
 
