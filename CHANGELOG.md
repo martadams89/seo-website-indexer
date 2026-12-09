@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.51.37](https://github.com/martadams89/seo-website-indexer/compare/v1.51.36...v1.51.37) (2026-12-08)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency google-auth-library to ^11.4.0 ([#666](https://github.com/martadams89/seo-website-indexer/issues/666)) ([e1126cc](https://github.com/martadams89/seo-website-indexer/commit/e1126cc9accd0de5277e43b21ca9a8291b19b8c4))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency typescript-eslint to ^8.75.0 ([#665](https://github.com/martadams89/seo-website-indexer/issues/665)) ([bc6baaf](https://github.com/martadams89/seo-website-indexer/commit/bc6baaf446ea3415cab2db630d134a4436a1e695))
+
 ## [1.51.36](https://github.com/martadams89/seo-website-indexer/compare/v1.51.35...v1.51.36) (2026-12-07)
 
 
