@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.51.38](https://github.com/martadams89/seo-website-indexer/compare/v1.51.37...v1.51.38) (2026-12-09)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @simplewebauthn/browser to ^14.2.0 ([#669](https://github.com/martadams89/seo-website-indexer/issues/669)) ([cd45a86](https://github.com/martadams89/seo-website-indexer/commit/cd45a86bd2ddd03321c1149821cbef2b4ac9f3bd))
+* **deps:** update dependency @simplewebauthn/server to ^14.2.0 ([#670](https://github.com/martadams89/seo-website-indexer/issues/670)) ([4eda9b2](https://github.com/martadams89/seo-website-indexer/commit/4eda9b2bd441ec085daae7af0dbe55ccfbbeab29))
+* **deps:** update dependency lucide-react to ^1.89.0 ([#672](https://github.com/martadams89/seo-website-indexer/issues/672)) ([6827acd](https://github.com/martadams89/seo-website-indexer/commit/6827acddd795e7d918adaa350373bff319ab7f10))
+* **deps:** update dependency nodemailer to ^10.6.5 ([#668](https://github.com/martadams89/seo-website-indexer/issues/668)) ([5f25d7f](https://github.com/martadams89/seo-website-indexer/commit/5f25d7f54f5418b2557cf1b7fdabcfa2c680d31d))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency vite to ^8.4.2 ([#664](https://github.com/martadams89/seo-website-indexer/issues/664)) ([1f09212](https://github.com/martadams89/seo-website-indexer/commit/1f09212c2aa2eb0af83435dc0792e43d49273e23))
+
 ## [1.51.37](https://github.com/martadams89/seo-website-indexer/compare/v1.51.36...v1.51.37) (2026-12-08)
 
 
