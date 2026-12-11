@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.51.39](https://github.com/martadams89/seo-website-indexer/compare/v1.51.38...v1.51.39) (2026-12-10)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency nodemailer to ^10.6.6 ([#673](https://github.com/martadams89/seo-website-indexer/issues/673)) ([d4d389c](https://github.com/martadams89/seo-website-indexer/commit/d4d389c6eadbeceecd21043f37e4d1d98d4b9177))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency jsdom to ^31.1.0 ([#674](https://github.com/martadams89/seo-website-indexer/issues/674)) ([4ca01f3](https://github.com/martadams89/seo-website-indexer/commit/4ca01f3e348d06ab8a3a2db03ec7d07fec11b0a7))
+* **deps:** update dependency node to v26.15.0 ([#675](https://github.com/martadams89/seo-website-indexer/issues/675)) ([17bd6c9](https://github.com/martadams89/seo-website-indexer/commit/17bd6c9265af9696d9523a43fc1d0a2aedc05999))
+
 ## [1.51.38](https://github.com/martadams89/seo-website-indexer/compare/v1.51.37...v1.51.38) (2026-12-09)
 
 
