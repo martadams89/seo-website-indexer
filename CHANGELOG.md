@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.51.41](https://github.com/martadams89/seo-website-indexer/compare/v1.51.40...v1.51.41) (2026-12-13)
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency jsdom to ^31.3.0 ([#684](https://github.com/martadams89/seo-website-indexer/issues/684)) ([c86bc74](https://github.com/martadams89/seo-website-indexer/commit/c86bc7444a0dfc35a84d79744dfb6351f721f083))
+* **deps:** update dependency tsx to ^4.23.16 ([#683](https://github.com/martadams89/seo-website-indexer/issues/683)) ([227701b](https://github.com/martadams89/seo-website-indexer/commit/227701b264783ab08f20c999fdd205cd94d7223c))
+
 ## [1.51.40](https://github.com/martadams89/seo-website-indexer/compare/v1.51.39...v1.51.40) (2026-12-12)
 
 
