@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.51.43](https://github.com/martadams89/seo-website-indexer/compare/v1.51.42...v1.51.43) (2026-12-15)
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency @types/react to ^19.3.4 ([#690](https://github.com/martadams89/seo-website-indexer/issues/690)) ([962188d](https://github.com/martadams89/seo-website-indexer/commit/962188d6cd42a52e2e1f785d1b5aeeb86eb98ec9))
+* **deps:** update dependency vite to ^8.4.4 ([#691](https://github.com/martadams89/seo-website-indexer/issues/691)) ([d01857d](https://github.com/martadams89/seo-website-indexer/commit/d01857d609d0b91b2a046aa0e3f5f66cf4edd194))
+
 ## [1.51.42](https://github.com/martadams89/seo-website-indexer/compare/v1.51.41...v1.51.42) (2026-12-14)
 
 
