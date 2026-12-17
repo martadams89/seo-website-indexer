@@ -17,6 +17,7 @@ import {
   type ReplyPlan, type ReplyStatus, type ReviewFilter, type ReviewLocation, type StoredReview,
 } from '../reviews/store.js';
 import { normalizeReviewBrief } from '../reviews/rules.js';
+import { workspaceSlug } from '../auth/workspaces.js';
 import type { McpContext, ToolDef } from './tools.js';
 
 const LOCATION = z.string().describe('The location: its id from reviews_list_locations (or its exact title).');
@@ -34,8 +35,9 @@ function writableLocation(ctx: McpContext, ref: unknown): ReviewLocation {
   return loc;
 }
 
-function dashboardLink(ctx: McpContext, tab = 'approvals'): string | null {
-  return ctx.origin ? `${ctx.origin}/reviews?tab=${tab}` : null;
+/** The reply's approval page, in its own workspace (so the link never opens in another one). */
+function dashboardLink(ctx: McpContext, plan: ReplyPlan): string | null {
+  return ctx.origin ? `${ctx.origin}/w/${encodeURIComponent(workspaceSlug(plan.workspace_id))}/approve/reply/${plan.id}` : null;
 }
 
 function publicLocation(l: ReviewLocation) {
@@ -57,7 +59,7 @@ function publicReview(r: StoredReview) {
 
 /** What an assistant needs to know about a reply plan, including what happens next. */
 function presentPlan(ctx: McpContext, plan: ReplyPlan) {
-  const link = dashboardLink(ctx);
+  const link = dashboardLink(ctx, plan);
   const next: Record<ReplyStatus, string> = {
     published: 'Published. Google moderates replies; the moderation state shows on the review after the next sync.',
     needs_approval: `Waiting for a person to approve it on the dashboard${link ? ` (${link})` : ''}. Don't resubmit it to get around a rule.`,

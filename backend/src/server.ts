@@ -155,6 +155,7 @@ import {
   listUserWorkspaceAccess,
   createWorkspaceInvite, listWorkspaceInvites, revokeWorkspaceInvite, getInviteByToken, markInviteAccepted,
 } from './auth/workspaces.js';
+import { locateItemWorkspace } from './auth/locate-item.js';
 import {
   beginRegistration, finishRegistration, beginAuthentication, finishAuthentication,
   listPasskeys, deletePasskey,
@@ -843,6 +844,15 @@ app.get('/api/auth/sso/:provider/callback', async (req, reply) => {
 // ── Workspaces (the tenant / "client base") ──────────────────────────────────
 
 // List workspaces the caller can access, flagging the active one and ownership.
+// Which of the person's workspaces holds the item a dashboard link points at
+// (an Ads change, a review reply, a site…), so the link opens in that workspace.
+app.get('/api/workspaces/locate', async (req, reply) => {
+  const { kind, id } = req.query as { kind?: string; id?: string };
+  const workspaceId = locateItemWorkspace(currentUser(req), String(kind ?? ''), String(id ?? ''));
+  if (!workspaceId) return reply.status(404).send({ error: 'Not found.' });
+  return { workspace_id: workspaceId, slug: workspaceSlug(workspaceId) };
+});
+
 app.get('/api/workspaces', async (req) => {
   const user = currentUser(req);
   const active = currentWorkspace(req);

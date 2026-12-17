@@ -164,7 +164,8 @@ describe('Google Ads over MCP', () => {
     const plan = await m.tools.runTool(ctx, 'ads_update_budget', { account: accountId, campaignId: '1', dailyBudget: 120, rationale: 'Big opportunity, double the budget.' }) as { change_id: string; status: string; next_step: string; findings: Array<{ code: string }> };
     expect(plan.status).toBe('needs_approval');
     expect(plan.findings.map(f => f.code)).toContain('budget_increase_over_limit');
-    expect(plan.next_step).toContain('https://seo.example.com/ads?tab=changes&change=');
+    // The link names the client's workspace, so it never opens in whichever one the browser used last.
+    expect(plan.next_step).toContain(`https://seo.example.com/w/${m.ws.workspaceSlug(alice.workspaceId)}/ads?tab=changes&change=${plan.change_id}`);
     await expect(m.tools.runTool(ctx, 'ads_apply_change', { changeId: plan.change_id })).rejects.toThrow(/approve/);
     expect(budgetMicros).toBe(55_000_000);
 

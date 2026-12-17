@@ -12,6 +12,7 @@
  */
 import { z } from 'zod';
 import { getGoogleAccountsForWorkspace, type GoogleAccount } from '../db/database.js';
+import { workspaceSlug } from '../auth/workspaces.js';
 import {
   ADS_SCOPE, AdsApiError, buildGaql, discoverCustomers, flattenRow, formatCustomerId, generateKeywordIdeas,
   getResourceMetadata, listAccessibleCustomers, microsToUnits, searchGaql, suggestLocations, MAX_ROWS,
@@ -87,9 +88,10 @@ function publicAccount(acc: AdsAccount) {
   };
 }
 
-function dashboardLink(ctx: McpContext, change?: AdsChange): string | null {
+/** The change on the dashboard, in its own workspace (so the link never opens in another one). */
+function dashboardLink(ctx: McpContext, change: AdsChange): string | null {
   if (!ctx.origin) return null;
-  return `${ctx.origin}/ads?tab=changes${change ? `&change=${change.id}` : ''}`;
+  return `${ctx.origin}/w/${encodeURIComponent(workspaceSlug(change.workspace_id))}/ads?tab=changes&change=${change.id}`;
 }
 
 /** What an assistant needs to know about a change plan, including what to do next. */

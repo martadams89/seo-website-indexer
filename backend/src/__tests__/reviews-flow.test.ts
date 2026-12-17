@@ -172,8 +172,9 @@ describe('Google reviews over MCP', () => {
 
   it('holds a reply to a 2-star review for approval, then publishes the edited version', async () => {
     const ctx = ctxFor(alice.user.id, ['mcp:read', 'reviews:write']);
-    const result = await m.tools.runTool(ctx, 'reviews_reply', { reviewId: reviewId('r2'), text: 'Sorry we were late. Please call us on 0113 000 0000 so we can put it right.' }) as { status: string; reply_id: string; findings: Array<{ code: string }> };
+    const result = await m.tools.runTool(ctx, 'reviews_reply', { reviewId: reviewId('r2'), text: 'Sorry we were late. Please call us on 0113 000 0000 so we can put it right.' }) as { status: string; reply_id: string; next_step: string; findings: Array<{ code: string }> };
     expect(result.status).toBe('needs_approval');
+    expect(result.next_step).toContain(`https://seo.example.com/w/${m.ws.workspaceSlug(alice.workspaceId)}/approve/reply/${result.reply_id}`);
     expect(result.findings.map(f => f.code)).toContain('low_rating');
     expect(calls.some(c => c.method === 'PUT')).toBe(false);
     // A person is told, with a link straight to the reply (batched for a minute in real use).
