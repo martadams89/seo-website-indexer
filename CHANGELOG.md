@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.51.45](https://github.com/martadams89/seo-website-indexer/compare/v1.51.44...v1.51.45) (2026-12-17)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency google-auth-library to ^11.4.1 ([#695](https://github.com/martadams89/seo-website-indexer/issues/695)) ([cdc8b70](https://github.com/martadams89/seo-website-indexer/commit/cdc8b702f7ae9f051f84688668d9f69636d8c078))
+* **deps:** update dependency lucide-react to ^1.93.0 ([#699](https://github.com/martadams89/seo-website-indexer/issues/699)) ([4b94cc1](https://github.com/martadams89/seo-website-indexer/commit/4b94cc141e246b927f4a5a9b797771ca53ce6ee5))
+* **deps:** update dependency lucide-react to ^1.94.0 ([#701](https://github.com/martadams89/seo-website-indexer/issues/701)) ([3f7097e](https://github.com/martadams89/seo-website-indexer/commit/3f7097e75c0d4919a83de4e03c260c46cc3140f5))
+* **deps:** update dependency react-router-dom to ^7.18.8 ([#698](https://github.com/martadams89/seo-website-indexer/issues/698)) ([dc2f401](https://github.com/martadams89/seo-website-indexer/commit/dc2f40113710a61ce1c80c4a69ddf2c395c15e9f))
+* open links to an Ads change, reply or site in the workspace that holds it ([#702](https://github.com/martadams89/seo-website-indexer/issues/702)) ([c33274f](https://github.com/martadams89/seo-website-indexer/commit/c33274f1fdb75dc279caeddc373cf2f4819f0876))
+
 ## [1.51.44](https://github.com/martadams89/seo-website-indexer/compare/v1.51.43...v1.51.44) (2026-12-16)
 
 
