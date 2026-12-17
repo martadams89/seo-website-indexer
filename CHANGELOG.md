@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.51.44](https://github.com/martadams89/seo-website-indexer/compare/v1.51.43...v1.51.44) (2026-12-16)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency fastify to ^5.12.10 ([#694](https://github.com/martadams89/seo-website-indexer/issues/694)) ([8100585](https://github.com/martadams89/seo-website-indexer/commit/81005852a3e9c186fd42cba05a166f0becfce2cb))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency typescript-eslint to ^8.76.0 ([#696](https://github.com/martadams89/seo-website-indexer/issues/696)) ([d6cad77](https://github.com/martadams89/seo-website-indexer/commit/d6cad775ee7f9d03f922dbb78a9adb8a392d724c))
+
 ## [1.51.43](https://github.com/martadams89/seo-website-indexer/compare/v1.51.42...v1.51.43) (2026-12-15)
 
 
