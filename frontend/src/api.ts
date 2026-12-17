@@ -556,6 +556,9 @@ export const api = {
 
   // ── Workspaces (tenant / client base) ──
   getWorkspaces: () => apiFetch<Workspace[]>('/api/workspaces'),
+  /** Which of my workspaces holds an item a link points at (404 when none). */
+  locateWorkspace: (kind: string, id: string) =>
+    apiFetch<{ workspace_id: string; slug: string }>(`/api/workspaces/locate?kind=${encodeURIComponent(kind)}&id=${encodeURIComponent(id)}`),
   createWorkspace: (name: string) =>
     apiFetch<Workspace>('/api/workspaces', { method: 'POST', body: JSON.stringify({ name }) }),
   renameWorkspace: (id: string, name: string) =>

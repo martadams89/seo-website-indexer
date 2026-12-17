@@ -2,8 +2,10 @@
  * Workspace context — the active tenant ("client base") the dashboard is
  * viewing. The workspace lives in the URL (/w/<slug>/…): links from emails and
  * chat messages open in the right workspace, and each browser tab keeps its
- * own. Every API call carries it as X-Workspace-Id. A URL without a workspace
- * is sent to the one used last (or the first one). Switching navigates to the
+ * own. Every API call carries it as X-Workspace-Id. A link to a specific item
+ * (an Ads change, a reply, a site…) opens in the workspace that holds it, even
+ * when the URL names no workspace or another one. Any other URL without a
+ * workspace is sent to the one used last (or the first one). Switching navigates to the
  * other workspace's URL, which reloads so all page data refetches under the
  * new tenant — simple and leak-proof.
  *
@@ -14,6 +16,7 @@ import { createContext, useContext, useEffect, useRef, useState, useCallback, ty
 import { Building2, Loader2 } from 'lucide-react';
 import { api, getActiveWorkspaceId, setActiveWorkspaceId, type Workspace } from '../api';
 import { ROUTER_BASENAME, URL_WORKSPACE, workspacePath } from '../api/client';
+import { linkedItem } from './linkedItem';
 
 interface WorkspaceValue {
   workspaces: Workspace[];
@@ -47,19 +50,27 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     const list = await api.getWorkspaces();
     latest.current = list;
     setWorkspaces(list);
+    // A link to a specific item opens in the workspace that holds it.
+    const item = linkedItem(innerPath(), window.location.search);
+    const located = item ? await api.locateWorkspace(item.kind, item.id).catch(() => null) : null;
+    const owner = (located && list.find(w => w.id === located.workspace_id)) || null;
     if (URL_WORKSPACE) {
       const ref = URL_WORKSPACE.toLowerCase();
       const match = list.find(w => w.slug === ref || w.id === URL_WORKSPACE);
-      if (!match) { setMissing(URL_WORKSPACE); return; }
-      setActiveWorkspaceId(match.id);
-      setActiveId(match.id);
-      // An id in the URL (old link) is swapped for the readable slug.
-      if (match.slug && ref !== match.slug) window.location.replace(`${workspacePath(match.slug, innerPath())}${window.location.search}${window.location.hash}`);
+      const target = owner ?? match;
+      if (!target) { setMissing(URL_WORKSPACE); return; }
+      setActiveWorkspaceId(target.id);
+      setActiveId(target.id);
+      // Another workspace's item, or an id in the URL (old link): go to the right workspace's readable slug.
+      if (target.slug && (target !== match || ref !== target.slug)) {
+        window.location.replace(`${workspacePath(target.slug, innerPath())}${window.location.search}${window.location.hash}`);
+        if (target !== match) await new Promise(() => { /* keep the spinner up while the browser navigates */ });
+      }
       return;
     }
-    // No workspace in the URL: use the one this browser used last (or the first), and put it in the URL.
+    // No workspace in the URL: use the item's, else the one this browser used last (or the first), and put it in the URL.
     const stored = getActiveWorkspaceId();
-    const valid = (stored && list.find(w => w.id === stored)) || list.find(w => w.is_active) || list[0] || null;
+    const valid = owner ?? ((stored && list.find(w => w.id === stored)) || list.find(w => w.is_active) || list[0] || null);
     setActiveWorkspaceId(valid?.id ?? null);
     setActiveId(valid?.id ?? null);
     if (valid?.slug) {
