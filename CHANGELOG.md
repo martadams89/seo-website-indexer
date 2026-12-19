@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.51.46](https://github.com/martadams89/seo-website-indexer/compare/v1.51.45...v1.51.46) (2026-12-18)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @modelcontextprotocol/sdk to ^1.32.3 ([#704](https://github.com/martadams89/seo-website-indexer/issues/704)) ([b54ebc8](https://github.com/martadams89/seo-website-indexer/commit/b54ebc8efc0ab18e211d05cf58101f89015c4a7c))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency node to v26.15.1 ([#703](https://github.com/martadams89/seo-website-indexer/issues/703)) ([0ceded9](https://github.com/martadams89/seo-website-indexer/commit/0ceded99f5f41cfae537e88520411464729587c9))
+
 ## [1.51.45](https://github.com/martadams89/seo-website-indexer/compare/v1.51.44...v1.51.45) (2026-12-17)
 
 
