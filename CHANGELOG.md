@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.51.47](https://github.com/martadams89/seo-website-indexer/compare/v1.51.46...v1.51.47) (2026-12-19)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency nodemailer to ^10.6.8 ([#706](https://github.com/martadams89/seo-website-indexer/issues/706)) ([320659f](https://github.com/martadams89/seo-website-indexer/commit/320659f8db6df5d74dcb5dfc637a9bfbff8b9ffa))
+
 ## [1.51.46](https://github.com/martadams89/seo-website-indexer/compare/v1.51.45...v1.51.46) (2026-12-18)
 
 
