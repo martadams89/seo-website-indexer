@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.51.49](https://github.com/martadams89/seo-website-indexer/compare/v1.51.48...v1.51.49) (2026-12-22)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency @fastify/rate-limit to ^11.3.1 ([#713](https://github.com/martadams89/seo-website-indexer/issues/713)) ([3f87917](https://github.com/martadams89/seo-website-indexer/commit/3f8791720b3a1ea8c2590b3008de9e10fdea124b))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency globals to ^17.15.1 ([#711](https://github.com/martadams89/seo-website-indexer/issues/711)) ([34d8d52](https://github.com/martadams89/seo-website-indexer/commit/34d8d528460a6684eec8ee2d1033bcada918d961))
+* **deps:** update dependency vite to ^8.4.5 ([#712](https://github.com/martadams89/seo-website-indexer/issues/712)) ([e811b2f](https://github.com/martadams89/seo-website-indexer/commit/e811b2fa6855a430e0917196342afc1317de37ac))
+
 ## [1.51.48](https://github.com/martadams89/seo-website-indexer/compare/v1.51.47...v1.51.48) (2026-12-21)
 
 
