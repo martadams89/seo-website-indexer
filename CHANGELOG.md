@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.51.50](https://github.com/martadams89/seo-website-indexer/compare/v1.51.49...v1.51.50) (2026-12-23)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency nodemailer to ^10.6.11 ([#715](https://github.com/martadams89/seo-website-indexer/issues/715)) ([e01448e](https://github.com/martadams89/seo-website-indexer/commit/e01448e8febae2d7d371641b493a541a9fe1a20d))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency @vitejs/plugin-react to ^6.4.0 ([#716](https://github.com/martadams89/seo-website-indexer/issues/716)) ([8cd1335](https://github.com/martadams89/seo-website-indexer/commit/8cd133556d9d661d8a367c69a76de59b2fe8f47f))
+* **deps:** update dependency typescript-eslint to ^8.77.0 ([#717](https://github.com/martadams89/seo-website-indexer/issues/717)) ([13abd95](https://github.com/martadams89/seo-website-indexer/commit/13abd951232eb0c2dfd2b2ccf1c7964b93c2e8e9))
+
 ## [1.51.49](https://github.com/martadams89/seo-website-indexer/compare/v1.51.48...v1.51.49) (2026-12-22)
 
 
