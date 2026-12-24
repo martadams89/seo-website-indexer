@@ -21,7 +21,7 @@
     "fastify": "^5.12.10",
     "google-auth-library": "^11.4.1",
     "node-cron": "^4.6.0",
-    "nodemailer": "^10.6.11",
+    "nodemailer": "^11.1.0",
     "parse5": "^8.1.1",
     "pino": "^10.4.0",
     "pino-pretty": "^13.2.0",
