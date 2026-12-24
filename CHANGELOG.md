@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.51.51](https://github.com/martadams89/seo-website-indexer/compare/v1.51.50...v1.51.51) (2026-12-24)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency lucide-react to ^1.96.0 ([#720](https://github.com/martadams89/seo-website-indexer/issues/720)) ([7421ce2](https://github.com/martadams89/seo-website-indexer/commit/7421ce2addbb504271cd008ffe363251eea4365b))
+* **deps:** update dependency nodemailer to v11 ([#721](https://github.com/martadams89/seo-website-indexer/issues/721)) ([4606f79](https://github.com/martadams89/seo-website-indexer/commit/4606f798d61263cfb4e4936c8785a95bb652b01b))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency vite to ^8.4.6 ([#719](https://github.com/martadams89/seo-website-indexer/issues/719)) ([49c6a59](https://github.com/martadams89/seo-website-indexer/commit/49c6a59e3013856f9cc7d139f1de1457863fca2e))
+
 ## [1.51.50](https://github.com/martadams89/seo-website-indexer/compare/v1.51.49...v1.51.50) (2026-12-23)
 
 
