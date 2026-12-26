@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.51.52](https://github.com/martadams89/seo-website-indexer/compare/v1.51.51...v1.51.52) (2026-12-25)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency node-cron to ^4.6.2 ([#723](https://github.com/martadams89/seo-website-indexer/issues/723)) ([0db2f85](https://github.com/martadams89/seo-website-indexer/commit/0db2f85f517b6ce811a3d8f8e50967139eebfbf4))
+
 ## [1.51.51](https://github.com/martadams89/seo-website-indexer/compare/v1.51.50...v1.51.51) (2026-12-24)
 
 
