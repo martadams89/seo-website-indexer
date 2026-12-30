@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.51.54](https://github.com/martadams89/seo-website-indexer/compare/v1.51.53...v1.51.54) (2026-12-29)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency node-cron to ^4.7.0 ([#729](https://github.com/martadams89/seo-website-indexer/issues/729)) ([60c7f73](https://github.com/martadams89/seo-website-indexer/commit/60c7f73101e77da86d45d812bfa65c92d19663f6))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency typescript-eslint to ^8.79.0 ([#728](https://github.com/martadams89/seo-website-indexer/issues/728)) ([70cf7be](https://github.com/martadams89/seo-website-indexer/commit/70cf7be0c784535512bd3677ba394275f00a8785))
+
 ## [1.51.53](https://github.com/martadams89/seo-website-indexer/compare/v1.51.52...v1.51.53) (2026-12-27)
 
 
