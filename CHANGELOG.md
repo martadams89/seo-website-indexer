@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.51.55](https://github.com/martadams89/seo-website-indexer/compare/v1.51.54...v1.51.55) (2026-12-30)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update dependency lucide-react to ^1.97.0 ([#732](https://github.com/martadams89/seo-website-indexer/issues/732)) ([e03506f](https://github.com/martadams89/seo-website-indexer/commit/e03506f2c240ad9e3d98de3aea5b26f7ebf4cdb9))
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency tsx to ^4.23.18 ([#731](https://github.com/martadams89/seo-website-indexer/issues/731)) ([504f327](https://github.com/martadams89/seo-website-indexer/commit/504f327cfdfc03c0dd37df80dabdb09e6cd71c77))
+
 ## [1.51.54](https://github.com/martadams89/seo-website-indexer/compare/v1.51.53...v1.51.54) (2026-12-29)
 
 
